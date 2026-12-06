@@ -639,6 +639,8 @@
 	<td>Micha Wiedenmann</td>
 	<td>Allen Yen</td>
       </tr><tr>
+	<td>Marco Johannes Maier</td>
+	<td>GeorgeTR1</td>
       </tr>
     </table>
     <p>
@@ -647,6 +649,74 @@
         Icons</a> Copyright(C) 1998 by Dean S. Jones<br />
     </p>
     <h2 id="Releases">Releases</h2>
+    <h3>
+       <a href="https://www.scintilla.org/scite570.zip">Release 5.7.0</a>
+    </h3>
+    <ul>
+	<li>SciTE</li>
+	<ul>
+		<li>
+		Released 4 December 2026.
+		</li>
+	</ul>
+	<li>Lexilla 5.5.6</li>
+	<ul>
+		<li>
+		Lexilla requires a C++20 compiler. GCC 14 and MSVC 2022 are supported.
+		</li>
+		<li>
+		Replace all calls to ctype.h functions to avoid undefined behaviour and bugs.
+		Add IsPunctuation and IsControl functions in CharacterSet.h.
+		Prefer IsASCII to less-safe code.
+		<a href="https://github.com/ScintillaOrg/lexilla/issues/396">Issue #396</a>,
+		<a href="https://github.com/ScintillaOrg/lexilla/issues/388">Issue #388</a>.
+		</li>
+		<li>
+		Go: Option lexer.cpp.digit.separator to choose a digit separator in numeric literals.
+		Defaults to ' (quote) which is correct for C++.
+		_ (underscore) is correct for Go and some other languages.
+		<a href="https://github.com/ScintillaOrg/lexilla/issues/401/">Issue #401</a>.
+		</li>
+		<li>
+		R: Support more forms of hexadecimal floating point literals,
+		identifiers that start with '.',
+		and non-ASCII identifiers.
+		Treat '_' and '@' as operators.
+		<a href="https://github.com/ScintillaOrg/lexilla/issues/397">Issue #397</a>,
+		<a href="https://github.com/ScintillaOrg/lexilla/pull/398">Pull request #398</a>.
+		</li>
+		<li>
+		R: Implement substyles for identifiers SCE_R_IDENTIFIER to highlight multiple lists of
+		names such as constants and packages.
+		Treat ..., ..1, and similar as keywords.
+		<a href="https://github.com/ScintillaOrg/lexilla/issues/397">Issue #397</a>,
+		<a href="https://github.com/ScintillaOrg/lexilla/pull/399">Pull request #399</a>.
+		</li>
+	</ul>
+	<li>Scintilla 5.7.0</li>
+	<ul>
+		<li>
+		Scintilla requires a C++20 compiler. GCC 14 and MSVC 2022 are supported.
+		</li>
+		<li>
+		Cocoa now requires macOS 12 or later.
+		</li>
+		<li>
+		Fix crash on macOS 27 when scrolling before file start.
+		</li>
+		<li>
+		Fix paste into virtual space in SC_MULTIPASTE_EACH mode.
+		<a href="https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18606">Notepad++ Issue #18606</a>.
+		</li>
+		<li>
+		Fix extraneous area drawn in blob background colour for hidden escape sequences.
+		<a href="https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18638">Notepad++ Issue #18638</a>.
+		</li>
+		<li>
+		Don't draw very thin (0.0001 pixel) indicators which may be due to hidden text.
+		</li>
+	</ul>
+    </ul>
     <h3>
        <a href="https://www.scintilla.org/scite569.zip">Release 5.6.9</a>
     </h3>
